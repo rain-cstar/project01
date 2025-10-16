@@ -5,4 +5,4 @@ const db=mysql.createPool({
   password:'312904',
   database:'my_db_01'
 })
-module.exports=db
+module.exports=db;
